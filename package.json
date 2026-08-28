@@ -1,0 +1,9 @@
+{
+  "name":"dev20-discord-bot",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=20"},
+  "scripts":{"start":"node index.js"},
+  "dependencies":{"better-sqlite3":"^13.0.3","discord.js":"^14.27.0","dotenv":"^16.6.1"}
+}
